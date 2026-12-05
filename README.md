@@ -2,7 +2,7 @@
 
 Explore all 118 elements in an interactive web-based Periodic Table. Each element includes a detailed description, discovery information, and a 3D Bohr-style atom model.
 
-![Screenshot of the Periodic Table of Elements](img/periodic-table-demo.mp4)
+![Demo Video of the Periodic Table of Elements](img/periodic-table-demo.mp4)
 
 ## Features
 
